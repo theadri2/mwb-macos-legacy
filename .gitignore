@@ -1,0 +1,6 @@
+/mwb
+*.o
+*.log
+*.zip
+.DS_Store
+config.toml
